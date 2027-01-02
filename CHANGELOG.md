@@ -12,10 +12,16 @@ which document gets issued, when it gets filed, or what an operator has to do ab
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [3.0.0] - 2027-01-02
+
 ### Changed
 
-- Built and tested against Medusa 2.25.4 (was 2.23.0); the peer dependencies pin 2.25.4, so
-  install it alongside that Medusa version.
+- **BREAKING: requires Medusa 2.25.9.** Built and tested against Medusa 2.25.9 (was 2.23.0 in 2.0.0); the peer
+  dependencies pin 2.25.9, so install it alongside that Medusa version and stay on 2.0.0 with
+  Medusa 2.23.0.
+- The package author is ZanReal.
 
 ## [2.0.0] - 2026-11-22
 
@@ -97,7 +103,8 @@ First public release. MIT, published from CI with npm provenance.
 - **Order timeline entry** recording issuance.
 - **Admin UI in English and Polish.**
 
-[Unreleased]: https://github.com/zanreal-labs/medusa-infakt/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/zanreal-labs/medusa-infakt/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/zanreal-labs/medusa-infakt/compare/v2.0.0...v3.0.0
 [2.0.0]: https://github.com/zanreal-labs/medusa-infakt/compare/v1.0.1...v2.0.0
 [1.0.1]: https://github.com/zanreal-labs/medusa-infakt/releases/tag/v1.0.1
 [1.0.0]: https://github.com/zanreal-labs/medusa-infakt/releases/tag/v1.0.0
