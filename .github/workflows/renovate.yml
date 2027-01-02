@@ -79,6 +79,10 @@ jobs:
           # do nothing at all on a branch where it has gone missing.
           RENOVATE_ONBOARDING: "false"
           RENOVATE_REQUIRE_CONFIG: required
+          # Lets pnpm read our .pnpmfile.cjs while it updates the lockfile; without it
+          # the lockfile never matches and CI cannot install. Package install scripts
+          # stay off (ignoreScripts is on by default).
+          RENOVATE_ALLOW_SCRIPTS: "true"
           LOG_LEVEL: ${{ inputs.log-level || 'info' }}
           # Manual "ignore-schedule" run: override renovate.json's schedules for
           # this run only. minimumReleaseAge and every other rule still apply.
